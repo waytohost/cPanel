@@ -1,4 +1,5 @@
-
+````markdown
+ cPanel Disk Usage Checker
 
 Displays cPanel accounts using more than **90% disk quota**.
 
@@ -11,7 +12,7 @@ The script:
 
 ---
 
-## Requirements
+ Requirements
 
 - cPanel server
 - Root privileges
@@ -20,9 +21,9 @@ The script:
 
 ---
 
-## Usage
+ Usage
 
-### Step 1: Download the Script
+ Step 1: Download the Script
 
 Download the script using **wget** or **curl**.
 
@@ -40,7 +41,7 @@ curl https://raw.githubusercontent.com/waytohost/cPanel/main/cpanelduc.sh -o cpa
 
 ---
 
-### Step 2: Make it Executable
+ Step 2: Make it Executable
 
 ```bash
 chmod +x cpanelduc
@@ -48,7 +49,7 @@ chmod +x cpanelduc
 
 ---
 
-### Step 3: Run the Script
+Step 3: Run the Script
 
 ```bash
 ./cpanelduc
@@ -56,7 +57,7 @@ chmod +x cpanelduc
 
 ---
 
-## Quick Setup (One Command)
+ Quick Setup (One Command)
 
 ```bash
 wget https://raw.githubusercontent.com/waytohost/cPanel/main/cpanelduc.sh -O cpanelduc && chmod +x cpanelduc && ./cpanelduc
@@ -64,7 +65,7 @@ wget https://raw.githubusercontent.com/waytohost/cPanel/main/cpanelduc.sh -O cpa
 
 ---
 
-## Example Output
+ Example Output
 
 ```
 Show Accounts Over 90% Disk Usage
@@ -82,7 +83,7 @@ Disk usage(%)   Username
 
 ---
 
-## Repository
+ Repository
 
 [https://github.com/waytohost/cPanel](https://github.com/waytohost/cPanel)
 
