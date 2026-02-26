@@ -1,5 +1,4 @@
-````markdown
- cPanel Disk Usage Checker
+cPanel Disk Usage Checker
 
 Displays cPanel accounts using more than **90% disk quota**.
 
@@ -10,7 +9,7 @@ The script:
 - Shows accounts above 90% usage
 - Works on cPanel servers via `uapi`
 
----
+
 
  Requirements
 
