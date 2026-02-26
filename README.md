@@ -38,7 +38,7 @@ Using curl:
 curl https://raw.githubusercontent.com/waytohost/cPanel/main/cpanelduc.sh -o cpanelduc
 ```
 
----
+
 
  Step 2: Make it Executable
 
@@ -46,7 +46,7 @@ curl https://raw.githubusercontent.com/waytohost/cPanel/main/cpanelduc.sh -o cpa
 chmod +x cpanelduc
 ```
 
----
+
 
 Step 3: Run the Script
 
@@ -54,7 +54,7 @@ Step 3: Run the Script
 ./cpanelduc
 ```
 
----
+
 
  Quick Setup (One Command)
 
@@ -62,7 +62,7 @@ Step 3: Run the Script
 wget https://raw.githubusercontent.com/waytohost/cPanel/main/cpanelduc.sh -O cpanelduc && chmod +x cpanelduc && ./cpanelduc
 ```
 
----
+
 
  Example Output
 
@@ -80,11 +80,10 @@ Disk usage(%)   Username
 ----------------------------------
 ```
 
----
+
 
  Repository
 
 [https://github.com/waytohost/cPanel](https://github.com/waytohost/cPanel)
 
-```
-```
+
